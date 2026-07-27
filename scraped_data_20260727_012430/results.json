@@ -1,0 +1,24 @@
+[
+  {
+    "url": "http://g7ejphhubv5idbbu3hb3wawrs5adw7tkx7yjabnf65xtzztgg4hcsqqd.onion",
+    "title": "DEF CON® Hacking Conference Home",
+    "matched_filters": [
+      "NV",
+      "702"
+    ],
+    "extracted_data": {
+      "emails": [
+        "info@defcon.org"
+      ],
+      "phone_numbers": [
+        "(702) 893-8000",
+        "(702) 433-5880",
+        "(702) 784-5700"
+      ],
+      "usernames": [
+        "defcon"
+      ]
+    },
+    "scraped_at": "2026-07-27T01:24:31.565512"
+  }
+]
